@@ -1,0 +1,97 @@
+nav{
+    padding: 20px;
+    background-color: rgb(141, 139, 139);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav li {
+    margin: 30px;
+    display: inline;
+}
+nav li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+   
+
+}
+#ad{
+    width: 150px;
+}
+
+
+#img{
+    height: 745px;
+}
+
+.Isreal{
+    padding: 20px;
+    display: flex;
+    background-color: black;
+}
+.Isreal li{
+    margin: 30px;
+    display: inline;
+}
+.Isreal li a{
+    color: rgb(121,121,107);
+    text-decoration: none;
+}
+.festus{
+    text-align: center;
+    margin: 50px;
+    position: absolute;
+    top: 250px;
+    color: white;
+    margin-left: 600px;
+}
+.btn{
+    padding: 20px;
+    background-color: white;
+    font-size: 20px;
+}
+.btn:hover{
+    background-color: white;
+    color: rgb(141, 139, 139);
+    transition: 0.5s;
+}
+.btn a{
+    text-decoration: none;
+    color: black;
+
+}
+
+.pad{
+    padding: 10px;
+    width: 900px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 500px;
+}
+
+.pac{
+    background-color: rgb(250, 118, 118);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .festus{
+        margin-left: 200px;
+        font-size: 20px;
+    }
+    .pad{
+        width: 300px;
+        margin-left: 100px;
+    }
+    .btn{
+        font-size: 15px;
+        padding: 10px;
+    }
+    nav{
+        flex-direction: column;
+        text-align: center;
+    }
+}
